@@ -1,7 +1,9 @@
 import asyncio
+import json
 from typing import List
 
 import asyncmy
+from asyncmy.constants.FIELD_TYPE import JSON as MYSQL_JSON
 from asyncmy.cursors import DictCursor
 from asyncmy.errors import OperationalError
 from asyncmy.replication import BinLogStream
@@ -48,6 +50,16 @@ class MySQL(Source):
                     ret = await cur.fetchall()
                     if not ret:
                         break
+                    # A plain SELECT returns JSON columns as their raw text
+                    # serialization, unlike the binlog stream below (which
+                    # decodes them natively), so they'd otherwise reach
+                    # Meilisearch as strings instead of objects/arrays.
+                    json_fields = [desc[0] for desc in cur.description if desc[1] == MYSQL_JSON]
+                    if json_fields:
+                        for row in ret:
+                            for field in json_fields:
+                                if row[field] is not None:
+                                    row[field] = json.loads(row[field])
                     offset += size
                     yield ret
 
