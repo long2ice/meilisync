@@ -1,7 +1,7 @@
 # meilisync
 
 [![image](https://img.shields.io/pypi/v/meilisync.svg?style=flat)](https://pypi.python.org/pypi/meilisync)
-[![image](https://img.shields.io/github/license/meilisync/meilisync)](https://github.com/meilisync/meilisync)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/meilisync/blob/dev/LICENSE)
 [![image](https://github.com/meilisync/meilisync/workflows/pypi/badge.svg)](https://github.com/meilisync/meilisync/actions?query=workflow:pypi)
 [![image](https://github.com/meilisync/meilisync/workflows/ci/badge.svg)](https://github.com/meilisync/meilisync/actions?query=workflow:ci)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/meilisync?color=5cc141)](https://github.com/long2ice/meilisync)
@@ -221,4 +221,4 @@ Sentry configuration.
 ## License
 
 This project is licensed under the
-[Apache-2.0](https://github.com/meilisync/meilisync/blob/main/LICENSE) License.
+[MITNC-1.0](https://github.com/long2ice/meilisync/blob/dev/LICENSE) License.

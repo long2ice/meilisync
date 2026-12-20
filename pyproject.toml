@@ -4,7 +4,7 @@ description = "Realtime sync data from MySQL/PostgreSQL/MongoDB to meilisearch"
 documentation = "https://github.com/meilisync/meilisync"
 include = ["CHANGELOG.md", "LICENSE", "README.md"]
 keywords = ["meilisearch", "postgres", "mysql", "mongodb", "sync"]
-license = "Apache-2.0"
+license = "LicenseRef-MITNC-1.0"
 name = "meilisync"
 packages = [{ include = "meilisync" }]
 readme = "README.md"
